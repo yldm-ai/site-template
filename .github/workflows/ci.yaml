@@ -6,7 +6,7 @@ on:
 
 jobs:
   build-and-deploy:
-    runs-on: ubuntu-latest
+    runs-on: yldm-backend-runners
     steps:
       - name: Checkout
         uses: actions/checkout@v3
